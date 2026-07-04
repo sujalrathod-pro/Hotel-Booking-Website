@@ -1,0 +1,149 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter,sans-serif;
+}
+
+body{
+background:#05060a;
+color:white;
+overflow:hidden;
+}
+
+#three-container{
+position:fixed;
+inset:0;
+z-index:-10;
+}
+
+.navbar{
+position:fixed;
+width:100%;
+padding:25px 50px;
+display:flex;
+justify-content:space-between;
+z-index:100;
+}
+
+.links{
+display:flex;
+gap:30px;
+}
+
+.links a{
+text-decoration:none;
+color:white;
+}
+
+.experience{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+padding:40px;
+}
+
+.glass-card{
+
+width:350px;
+
+padding:40px;
+
+background:
+rgba(255,255,255,.08);
+
+border:
+1px solid rgba(255,255,255,.1);
+
+backdrop-filter:
+blur(25px);
+
+border-radius:35px;
+
+transition:.5s;
+}
+
+.glass-card:hover{
+
+transform:
+translateY(-20px)
+rotateY(10deg);
+
+}
+
+.glass-card h1{
+margin-bottom:20px;
+font-size:32px;
+}
+
+.glass-card p{
+opacity:.8;
+line-height:1.6;
+}
+
+/* S3 HOTEL LUXURY UPGRADE */
+body{
+background:radial-gradient(circle at top,#10204d 0%,#05060a 45%,#020617 100%) !important;
+}
+
+button{
+background:linear-gradient(135deg,#00d4ff,#8b5cf6) !important;
+color:white !important;
+transition:.4s !important;
+}
+
+button:hover{
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 0 30px rgba(0,212,255,.6),0 0 60px rgba(139,92,246,.4);
+}
+
+.room-card,.suite,.card,.glass-panel{
+box-shadow:0 0 40px rgba(0,212,255,.15),0 0 80px rgba(139,92,246,.12) !important;
+}
+
+
+/* DUBAI LUXURY THEME */
+body{
+background:#0b0b0b !important;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:url('./assets/dubai-hotel.jpg') center center/cover no-repeat;
+z-index:-20;
+}
+
+body::after{
+content:"";
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.45);
+z-index:-19;
+}
+
+.glass-panel,.card,.suite,.room-card{
+background:rgba(20,20,20,.35)!important;
+backdrop-filter:blur(22px)!important;
+border:1px solid rgba(255,215,120,.35)!important;
+box-shadow:0 0 40px rgba(255,215,120,.25)!important;
+}
+
+button{
+background:linear-gradient(135deg,#fff8e1,#d4af37)!important;
+color:#111!important;
+font-weight:700!important;
+}
+
+button:hover{
+transform:translateY(-6px) scale(1.05)!important;
+box-shadow:0 0 35px rgba(212,175,55,.7)!important;
+}
+
+h1,h2,h3,.logo{
+color:#fff8e1!important;
+text-shadow:0 0 15px rgba(255,215,120,.35);
+}

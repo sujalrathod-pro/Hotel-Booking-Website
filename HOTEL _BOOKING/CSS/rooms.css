@@ -1,0 +1,166 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+position:relative;
+}
+
+/* GOLD BACKGROUND */
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+
+background:
+linear-gradient(rgba(0,0,0,.65),
+rgba(0,0,0,.65)),
+url("../assets/dubai-hotel.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+inset:0;
+
+background:
+radial-gradient(circle at left,
+rgba(212,175,55,.18),
+transparent 40%);
+
+z-index:-1;
+}
+
+.navbar{
+padding:30px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:2rem;
+font-weight:700;
+letter-spacing:5px;
+color:#f5d77a;
+}
+
+.links{
+display:flex;
+gap:35px;
+}
+
+.links a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+.links a:hover{
+color:#f5d77a;
+}
+
+.page-title{
+text-align:center;
+padding-top:100px;
+}
+
+.page-title h1{
+font-size:4rem;
+color:#fff5d6;
+margin-bottom:15px;
+text-shadow:0 0 20px rgba(212,175,55,.4);
+}
+
+.page-title p{
+font-size:1.2rem;
+color:#ddd;
+}
+
+.rooms{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+padding:80px 40px;
+}
+
+.room-card{
+width:360px;
+padding:40px;
+
+background:rgba(0,0,0,.55);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(212,175,55,.35);
+
+border-radius:35px;
+
+box-shadow:
+0 0 30px rgba(212,175,55,.15);
+
+transition:.4s;
+}
+
+.room-card:hover{
+transform:translateY(-10px);
+box-shadow:
+0 0 40px rgba(212,175,55,.45);
+}
+
+.room-card h2{
+font-size:2rem;
+color:#fff5d6;
+margin-bottom:20px;
+}
+
+.room-card p{
+color:#ddd;
+line-height:1.7;
+margin-bottom:30px;
+}
+
+button{
+padding:15px 35px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-weight:700;
+
+background:
+linear-gradient(
+135deg,
+#fff3c4,
+#d4af37
+);
+
+color:black;
+
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+
+box-shadow:
+0 0 25px rgba(212,175,55,.6);
+}
